@@ -2,6 +2,10 @@
 
 基本的にはC言語と同じ
 
+## main
+
+mainの返り値は`void`、引数はなし
+
 ## 型
 
 * 扱える型はCOMETで扱える型(`int`(16bit), `char`(8bit ascii))
@@ -11,3 +15,28 @@
 * if
 * while
 * for
+
+## 演算子
+
+* `+`, `-`, `|`, `&`, `^`, `<`, `>`, `<<`, `>>`
+    * VM命令でサポート
+* `*`, `/`, `%`
+    * 内部で予め用意した関数呼び出し(低速)
+
+## FizzBuzz
+
+```c
+void main() {
+  int i;
+  char buf[3];
+  for(i = 0 ; i < 100 ; i++) {
+    if(i % 15 == 0) { puts("FizzBuzz"); }
+    else if(i % 3 == 0) { puts("Fizz"); }
+    else if(i % 5 == 0) { puts("Buzz"); }
+    else {
+      itoa(i, buf, 10);
+      puts(buf);
+    }
+  }
+}
+```
