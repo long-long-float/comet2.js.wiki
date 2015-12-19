@@ -1,5 +1,7 @@
 # CASL-C
 
+参照: https://www.jitec.ipa.go.jp/1_13download/shiken_yougo_ver2_3.pdf (5ページ~)
+
 基本的にはC言語と同じ
 
 ## main
