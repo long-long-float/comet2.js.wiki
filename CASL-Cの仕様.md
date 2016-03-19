@@ -72,6 +72,24 @@ mainの返り値は`void`、引数はなし
 
 ## FizzBuzz
 
+### now 
+
+```c
+void main() {
+  int i;
+  for(i = 1 ; i < 10 ; i++) {
+    if(i % 15 == 0) { puts("FizzBuzz"); }
+    else if(i % 3 == 0) { puts("Fizz"); }
+    else if(i % 5 == 0) { puts("Buzz"); }
+    else {
+      puts("other");
+    }
+  }
+}
+```
+
+### goal
+
 ```c
 char buf[3];
 
@@ -88,4 +106,3 @@ void main() {
   }
 }
 ```
-***
